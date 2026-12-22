@@ -1,0 +1,34 @@
+THE LAST TAPE - GIẤY PHÉP VÀ GHI CÔNG
+=====================================
+
+1. Quyền chơi
+HoleTex cho bạn quyền tải và chơi miễn phí The Last Tape cho mục đích cá nhân,
+kể cả quay video hay livestream lúc chơi. Bạn không được bán lại, đăng lại file
+game ở nơi khác, hay tách lấy tài nguyên bên trong để dùng riêng.
+
+2. Không bảo đảm
+Game được cung cấp «nguyên trạng», không kèm bất kỳ bảo đảm nào. HoleTex và
+Epic Games không chịu trách nhiệm cho thiệt hại phát sinh từ việc dùng game.
+
+The Last Tape is provided "AS IS", without warranty of any kind. Neither
+HoleTex nor Epic Games, Inc. makes any representations, warranties or
+conditions, express or implied, and both disclaim all liabilities, in respect
+of this software and the Unreal Engine technology it contains.
+
+3. Unreal Engine
+The Last Tape uses Unreal® Engine. Unreal® is a trademark or registered
+trademark of Epic Games, Inc. in the United States of America and elsewhere.
+Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
+
+4. Tài nguyên bên thứ ba
+- Poly Haven (https://polyhaven.com): mô hình 3D và vật liệu, giấy phép CC0.
+- Resonance Audio (Google): âm thanh theo vị trí, đi kèm Unreal Engine. Thư viện
+  Resonance Audio và dữ liệu âm SADIE theo Apache License 2.0
+  (https://www.apache.org/licenses/LICENSE-2.0), có dùng PFFFT.
+- Font Roboto (Google), đi kèm Unreal Engine, Apache License 2.0.
+  Nguyên văn các thông báo giấy phép nằm trong thư mục ThirdPartyNotices của game.
+- Một số đồ vật 3D và giọng nói được tạo bằng công cụ AI qua Higgsfield.
+- Một số tài nguyên mẫu của Unreal Engine (Epic Games).
+
+5. Liên hệ
+https://github.com/holetexvn · https://holetex.com
