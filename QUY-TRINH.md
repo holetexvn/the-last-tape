@@ -12,7 +12,7 @@ Video: ‹LINK VIDEO› (video được Higgsfield tài trợ)
 |---|---|
 | Thời gian làm game | khoảng 4 tiếng 15 phút (18:19 tới 22:35, ngày 22/12/2026), tính tới bản 3, chưa gồm lúc chọn ý tưởng |
 | Số bản | 3 bản trong buổi tối, cộng 1 bản sửa lỗi sau khi chơi thử |
-| Số lần mình góp ý | 3 lần |
+| Góp ý của mình | 3 đợt, mỗi đợt có thể gồm nhiều tin nhắn |
 | Công cụ chính | Claude Code chạy Claude Opus 5.6 (mức suy nghĩ «high»), Unreal Engine 5.9 |
 | Cách làm | Claude viết thẳng code C++ và Python cho Unreal |
 | Đồ vật 3D | 13 mô hình lấy từ thư viện miễn phí Poly Haven, vài món tạo bằng Higgsfield |
@@ -35,7 +35,7 @@ MCP có thể hình dung như một cái cổng, giúp Claude dùng được m�
 Đầu tiên mình nhờ Claude tìm xem video game kinh dị nào đang có nhiều view, cả video AI làm game lẫn video chơi game. Vài video nó tìm được: «Which AI Can Make the Scariest Horror Game?» (2,44 triệu view), một video GPT-6 Astra làm game kinh dị bằng Unity (909 nghìn view), và các video chơi Fears to Fathom (có video tới 39 triệu view).
 
 Từ đó thì mình chốt mấy điều:
-- Chỉ cần **một màn**, nhưng chơi được từ đầu tới cuối. Lúc đầu mình định khoảng 3 đến 4 phút, bản cuối chơi khoảng 7 phút.
+- Chỉ cần **một màn**, nhưng chơi được từ đầu tới cuối. Lúc đầu chỉ định thử khoảng 90 giây, sau đó tăng dần, bản cuối chơi khoảng 7 phút.
 - Chỉ ở trong **một căn phòng**, để Claude dồn sức làm cho thật đẹp.
 - Không có quái vật hay máu me. Cái đáng sợ là cảm giác **có người đang theo dõi mình**.
 
@@ -70,7 +70,7 @@ Vì vậy mỗi người chơi sẽ thấy một cuộn băng khác nhau. Bạn 
 
 Mình không viết một prompt là xong. Mình xem từng bản rồi góp ý, Claude sửa. Dưới đây là những thay đổi lớn nhất:
 
-1. **Phải có giật mình, và âm thanh phải đáng sợ.** Bản đầu chỉ rùng rợn chứ chưa làm người chơi giật mình. Claude thêm năm chỗ giật mình, và giấu thêm một chỗ nữa. Chỗ đó thì Claude chỉ nói là có, chứ không nói nằm ở đâu.
+1. **Phải có giật mình, và âm thanh phải đáng sợ.** Kế hoạch đầu tiên chỉ có không khí rùng rợn, chưa có chỗ nào giật mình. Claude thêm năm chỗ giật mình, và giấu thêm một chỗ nữa. Chỗ đó thì Claude chỉ nói là có, chứ không nói nằm ở đâu.
 2. **Giữ không khí của bản 69 giây, thêm chi tiết.** Mình rất thích bản chạy thử, nên Claude giữ nguyên hình ảnh, chỉ thêm lời dẫn của nhân vật, lời thì thầm và vài đồ vật kể chuyện.
 3. **Lộ quá sớm.** Ở một bản, người chơi thấy điều đáng sợ ngay từ đầu, khi chưa kịp làm gì, nên vừa hết sợ vừa khó hiểu. Mình nói với Claude là mình không hiểu nó ở đâu ra. Claude đổi lại thứ tự, và chỉ đổi thứ tự thôi mà game đáng sợ hơn hẳn.
 4. **Cuộn băng chiếu lại khó hiểu.** Điểm này là do các agent kiểm tra của Claude phát hiện: xem đoạn băng thì chưa nhận ra là TV đang chiếu chính người chơi. Ở bản 3, Claude cho cuộn băng chiếu lại đoạn đường rõ hơn để người chơi nhận ra ngay.
@@ -158,4 +158,8 @@ Unreal Engine miễn phí với một game nhỏ và phát miễn phí như th�
 
 ## Prompt
 
-Prompt của game và trailer nằm trong thư mục [`prompts/`](prompts/). Mình đưa ý tưởng và góp ý, còn phần chữ của các prompt này là do Claude viết ra từ ý của mình.
+Prompt nằm trong thư mục `prompts/`:
+- [Prompt làm game](prompts/lam-game.md): lộ hết cốt truyện và các chỗ giật mình, các bạn chơi xong rồi hãy đọc.
+- [Prompt làm trailer bằng Muse Video 2](prompts/trailer-muse-video-2.md).
+
+Mình đưa ý tưởng và góp ý, còn phần chữ của các prompt này là do Claude viết ra từ ý của mình.

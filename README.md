@@ -63,7 +63,7 @@ Bản Mac: chưa có.
 - Máy quay, cái ghế, áo khoác và một món nữa được tạo bằng Higgsfield. 13 mô hình 3D và phần lớn vật liệu tường, sàn, gỗ lấy từ thư viện miễn phí [Poly Haven](https://polyhaven.com) (CC0).
 - Gần hết tiếng động do code tạo ra. Vài câu thoại ngắn dùng giọng đọc AI.
 
-Toàn bộ cách làm, chi phí và những lỗi đã gặp: [QUY-TRINH.md](QUY-TRINH.md). Prompt: [prompts/](prompts/). Hai phần này có nhắc tới diễn biến của game, nên các bạn chơi trước rồi hãy đọc. Đừng kể đoạn cuối trong phần bình luận cho người chưa chơi nhé.
+Toàn bộ cách làm, chi phí và những lỗi đã gặp: [QUY-TRINH.md](QUY-TRINH.md). Prompt làm game và trailer: [prompts/](prompts/). Prompt làm game lộ hết các chỗ giật mình, nên các bạn chơi xong rồi hãy đọc. Đừng kể đoạn cuối trong phần bình luận cho người chưa chơi nhé.
 
 ## Giấy phép
 Game được tặng miễn phí để chơi. Vui lòng không bán lại hoặc đăng lại file game ở nơi khác; hãy chia sẻ link trang này. Ghi công và điều khoản đầy đủ: [GIAY-PHEP.txt](GIAY-PHEP.txt).
