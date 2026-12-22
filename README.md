@@ -15,15 +15,15 @@ Video được Higgsfield tài trợ.
 - Chữ và giọng nói trong game là tiếng Anh.
 - Đây là bản thử, một màn, còn có thể có lỗi.
 
-## Tải và chơi
-Game không cần cài đặt. Các bạn tải về, giải nén rồi chạy luôn.
-
-1. Vào mục [**Releases**](../../releases/latest). Ở phần **Assets**, bấm vào **`The-Last-Tape-Windows.zip`** (‹DUNG LƯỢNG ZIP›). Đừng tải «Source code», vì file đó không có game.
+## Tải và cài
+1. Vào mục [**Releases**](../../releases/latest). Ở phần **Assets**, bấm vào file cài đặt **`The-Last-Tape-Setup.exe`** (427 MB). Đừng tải «Source code», vì file đó không có game.
    Trình duyệt có thể báo file này ít người tải: chọn giữ lại (Keep).
-2. Bấm chuột phải vào file zip, chọn **Giải nén tất cả** (Extract All). Đừng chạy game ngay bên trong file zip.
-3. Mở thư mục vừa giải nén, mở tiếp thư mục `The Last Tape`, rồi chạy **`‹TÊN FILE EXE›`**.
+2. Mở file vừa tải, bấm **Next** (Tiếp) cho tới khi xong. Không cần quyền quản trị.
+3. Mở **The Last Tape** từ biểu tượng trên màn hình nền hoặc từ menu Start.
 
-Muốn gỡ game thì chỉ cần xoá thư mục đó.
+**Không muốn cài?** Tải `The-Last-Tape-Windows.zip` (452 MB) cũng ở phần Assets. Bấm chuột phải vào file zip, chọn **Giải nén tất cả** (Extract All), mở thư mục `The Last Tape` rồi chạy `The Last Tape.exe`. Đừng chạy game ngay bên trong file zip.
+
+**Gỡ game:** Cài đặt Windows > Ứng dụng > The Last Tape > Gỡ cài đặt. Nếu dùng bản zip thì chỉ cần xoá thư mục game. Phần cài đặt bạn đã chỉnh trong game nằm ở `%LOCALAPPDATA%\CuonBang`, muốn sạch hẳn thì xoá luôn thư mục đó.
 
 ### Windows báo «Windows đã bảo vệ PC của bạn» (Windows protected your PC)?
 Game chưa có chữ ký số, nên Windows hiện cảnh báo này giống như với các file `.exe` mới và ít người tải. Cảnh báo này không có nghĩa là Windows đã tìm thấy virus.
@@ -31,9 +31,9 @@ Nếu các bạn tải file từ đúng trang này thì bấm **Thông tin thêm
 
 Muốn chắc file tải về đúng là file gốc, mở PowerShell trong thư mục chứa file và chạy:
 ```powershell
-Get-FileHash .\The-Last-Tape-Windows.zip -Algorithm SHA256
+Get-FileHash .\The-Last-Tape-Setup.exe -Algorithm SHA256
 ```
-Kết quả phải trùng với mã ghi ở mục Releases.
+Kết quả phải trùng với mã ghi ở mục Releases. Mỗi file có một mã riêng.
 
 ### Game không mở hoặc báo thiếu file .dll?
 Chạy file `Engine\Extras\Redist\en-us\UEPrereqSetup_x64.exe` trong thư mục game để cài các thư viện Windows cần thiết, rồi mở lại game.
@@ -42,11 +42,11 @@ Chạy file `Engine\Extras\Redist\en-us\UEPrereqSetup_x64.exe` trong thư mục 
 | | Nên có (ước tính) | Đã thử |
 |---|---|---|
 | Hệ điều hành | Windows 10 hoặc 11, 64-bit | Windows 11 |
-| Card đồ hoạ | DirectX 12, RTX 3060 / RX 6600 trở lên | RTX 3070 Ti |
+| Card đồ hoạ | DirectX 12, RTX 3060 / RX 6600 trở lên | RTX 3070 Ti 8 GB |
 | RAM | 16 GB | 64 GB |
-| Ổ cứng | ‹DUNG LƯỢNG GIẢI NÉN› trống | |
+| Ổ cứng | Khoảng 1 GB trống khi cài, game chiếm khoảng 520 MB | |
 
-Mới thử trên một máy như cột bên phải: ‹FPS BẢN SHIPPING›. Máy yếu hơn vẫn có thể chạy nhưng sẽ giật hơn.
+Mình mới thử trên đúng một máy như cột bên phải, chưa thử trên Windows 10 và các card khác. Máy yếu hơn có thể chạy giật hơn.
 Bản Mac: chưa có.
 
 ## Điều khiển
