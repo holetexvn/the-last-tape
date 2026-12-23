@@ -16,27 +16,35 @@ Video được Higgsfield tài trợ.
 - Đây là bản thử, một màn, còn có thể có lỗi.
 
 ## Tải và cài
-1. Vào mục [**Releases**](../../releases/latest). Ở phần **Assets**, bấm vào file cài đặt **`The-Last-Tape-Setup.exe`** (427 MB). Đừng tải «Source code», vì file đó không có game.
+1. Vào mục [**Releases**](../../releases/latest). Ở phần **Assets**, bấm vào file cài đặt **`The-Last-Tape-Setup.exe`** (khoảng 406 MB). Đừng tải «Source code», vì file đó không có game.
    Trình duyệt có thể báo file này ít người tải: chọn giữ lại (Keep).
-2. Mở file vừa tải, bấm **Next** (Tiếp) cho tới khi xong. Không cần quyền quản trị.
+2. Mở file vừa tải. Nếu Windows hiện bảng «Windows đã bảo vệ PC của bạn», bấm **Thông tin thêm** (More info) rồi **Vẫn chạy** (Run anyway), giải thích ở [bên dưới](#canh-bao). Sau đó làm theo các bước trên màn hình cho tới khi xong. File cài đặt không đòi quyền quản trị.
 3. Mở **The Last Tape** từ biểu tượng trên màn hình nền hoặc từ menu Start.
 
-**Không muốn cài?** Tải `The-Last-Tape-Windows.zip` (452 MB) cũng ở phần Assets. Bấm chuột phải vào file zip, chọn **Giải nén tất cả** (Extract All), mở thư mục `The Last Tape` rồi chạy `The Last Tape.exe`. Đừng chạy game ngay bên trong file zip.
+**Không muốn cài?** Tải `The-Last-Tape-Windows.zip` (khoảng 429 MB) cũng ở phần Assets. Bấm chuột phải vào file zip, chọn **Giải nén tất cả** (Extract All), mở thư mục `The Last Tape` rồi chạy `The Last Tape.exe`. Đừng chạy game ngay bên trong file zip.
 
-**Gỡ game:** Cài đặt Windows > Ứng dụng > The Last Tape > Gỡ cài đặt. Nếu dùng bản zip thì chỉ cần xoá thư mục game. Phần cài đặt bạn đã chỉnh trong game nằm ở `%LOCALAPPDATA%\CuonBang`, muốn sạch hẳn thì xoá luôn thư mục đó.
+**Gỡ game:** Cài đặt Windows > Ứng dụng > The Last Tape > Gỡ cài đặt. Nếu dùng bản zip thì chỉ cần xoá thư mục game. Thiết lập và bộ nhớ đệm của game nằm ở `%LOCALAPPDATA%\CuonBang` (dán dòng này vào thanh địa chỉ của File Explorer). Muốn sạch hẳn thì xoá luôn thư mục đó.
+
+<a id="canh-bao"></a>
 
 ### Windows báo «Windows đã bảo vệ PC của bạn» (Windows protected your PC)?
 Game chưa có chữ ký số, nên Windows hiện cảnh báo này giống như với các file `.exe` mới và ít người tải. Cảnh báo này không có nghĩa là Windows đã tìm thấy virus.
-Nếu các bạn tải file từ đúng trang này thì bấm **Thông tin thêm** (More info), rồi **Vẫn chạy** (Run anyway). Không cần tắt phần mềm diệt virus.
+Nếu bạn tải file từ đúng trang này thì bấm **Thông tin thêm** (More info), rồi **Vẫn chạy** (Run anyway). Không cần tắt phần mềm diệt virus.
 
 Muốn chắc file tải về đúng là file gốc, mở PowerShell trong thư mục chứa file và chạy:
 ```powershell
 Get-FileHash .\The-Last-Tape-Setup.exe -Algorithm SHA256
 ```
-Kết quả phải trùng với mã ghi ở mục Releases. Mỗi file có một mã riêng.
+Kết quả phải trùng với mã ghi ở mục Releases. Mỗi file có một mã riêng. Chữ hoa hay chữ thường đều được.
 
 ### Game không mở hoặc báo thiếu file .dll?
-Chạy file `Engine\Extras\Redist\en-us\UEPrereqSetup_x64.exe` trong thư mục game để cài các thư viện Windows cần thiết, rồi mở lại game.
+Game đã kèm sẵn các thư viện này. Nếu máy vẫn báo thiếu file, bạn cài thư viện Visual C++ của Microsoft có sẵn trong thư mục game:
+1. Bấm chuột phải vào biểu tượng game trên màn hình nền, chọn **Mở vị trí tệp** (Open file location).
+2. Nếu thư mục vừa mở tên là `Win64`, bấm mũi tên lên (↑) cạnh thanh địa chỉ ba lần, tới khi thấy thư mục `Engine`.
+3. Vào `Engine\Extras\Redist\en-us`, chạy `vc_redist.x64.exe`. Windows có thể hỏi quyền quản trị.
+4. Mở lại game.
+
+Với bản zip, thư mục `Engine` nằm ngay trong thư mục `The Last Tape`. Game cũng có thể tự hỏi cài thư viện này ở lần mở đầu tiên.
 
 ## Cấu hình
 | | Nên có (ước tính) | Đã thử |
@@ -44,9 +52,9 @@ Chạy file `Engine\Extras\Redist\en-us\UEPrereqSetup_x64.exe` trong thư mục 
 | Hệ điều hành | Windows 10 hoặc 11, 64-bit | Windows 11 |
 | Card đồ hoạ | DirectX 12, RTX 3060 / RX 6600 trở lên | RTX 3070 Ti 8 GB |
 | RAM | 16 GB | 64 GB |
-| Ổ cứng | Khoảng 1 GB trống khi cài, game chiếm khoảng 520 MB | |
+| Ổ cứng | Khoảng 1 GB trống khi cài, game chiếm khoảng 512 MB | |
 
-Mình mới thử trên đúng một máy như cột bên phải, chưa thử trên Windows 10 và các card khác. Máy yếu hơn có thể chạy giật hơn.
+Bản này mới được chạy thử trên đúng một máy như cột bên phải. Chưa thử trên Windows 10, các card khác và máy chưa có Visual C++. Máy yếu hơn có thể chạy giật hoặc không chạy được.
 Bản Mac: chưa có.
 
 ## Điều khiển
@@ -60,10 +68,14 @@ Bản Mac: chưa có.
 
 ## Game được làm thế nào
 - Claude Opus 5.6 viết code C++ và Python cho Unreal Engine 5.9: căn phòng, ánh sáng, âm thanh và các chỗ giật mình.
-- Máy quay, cái ghế, áo khoác và một món nữa được tạo bằng Higgsfield. 13 mô hình 3D và phần lớn vật liệu tường, sàn, gỗ lấy từ thư viện miễn phí [Poly Haven](https://polyhaven.com) (CC0).
+- Bốn đồ vật trong phòng được tạo bằng Higgsfield. 13 mô hình 3D và phần lớn vật liệu tường, sàn, gỗ lấy từ thư viện miễn phí [Poly Haven](https://polyhaven.com) (CC0).
 - Gần hết tiếng động do code tạo ra. Vài câu thoại ngắn dùng giọng đọc AI.
 
-Toàn bộ cách làm, chi phí và những lỗi đã gặp: [QUY-TRINH.md](QUY-TRINH.md). Prompt làm game và trailer: [prompts/](prompts/). Prompt làm game lộ hết các chỗ giật mình, nên các bạn chơi xong rồi hãy đọc. Đừng kể đoạn cuối trong phần bình luận cho người chưa chơi nhé.
+⚠️ **Chơi xong rồi hãy đọc hai mục này, vì có tiết lộ nội dung game:**
+- Toàn bộ cách làm, chi phí và những lỗi đã gặp: [QUY-TRINH.md](QUY-TRINH.md)
+- Prompt làm game và trailer: [prompts/](prompts/)
+
+Đừng kể đoạn cuối trong phần bình luận cho người chưa chơi nhé.
 
 ## Giấy phép
 Game được tặng miễn phí để chơi. Vui lòng không bán lại hoặc đăng lại file game ở nơi khác; hãy chia sẻ link trang này. Ghi công và điều khoản đầy đủ: [GIAY-PHEP.txt](GIAY-PHEP.txt).

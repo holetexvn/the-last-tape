@@ -2,7 +2,7 @@
 
 Đây là toàn bộ cách mình và Claude đã làm game kinh dị «The Last Tape», từ lúc chọn ý tưởng tới lúc có bản chơi được và trailer. Các bạn có thể dựa vào đây để tự làm một game của riêng mình.
 
-> ⚠️ **Nên chơi game trước rồi mới đọc.** Tài liệu này kể cách làm, không kể các chỗ giật mình nằm ở đâu. Nhưng một vài đoạn sẽ nói về cách game được dựng, nên đọc trước thì sẽ bớt sợ.
+> ⚠️ **Nên chơi game trước rồi mới đọc.** Tài liệu này kể cách làm, không kể các chỗ giật mình nằm ở đâu. Nhưng có nói ý tưởng chính của câu chuyện, nên đọc trước thì sẽ bớt sợ.
 
 Video: ‹LINK VIDEO› (video được Higgsfield tài trợ)
 
