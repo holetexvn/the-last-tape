@@ -18,10 +18,10 @@ Video được Higgsfield tài trợ.
 ## Tải và cài
 1. Vào mục [**Releases**](../../releases/latest). Ở phần **Assets**, bấm vào file cài đặt **`The-Last-Tape-Setup.exe`** (khoảng 406 MB). Đừng tải «Source code», vì file đó không có game.
    Trình duyệt có thể báo file này ít người tải: chọn giữ lại (Keep).
-2. Mở file vừa tải. Nếu Windows hiện bảng «Windows đã bảo vệ PC của bạn», bấm **Thông tin thêm** (More info) rồi **Vẫn chạy** (Run anyway), giải thích ở [bên dưới](#canh-bao). Sau đó làm theo các bước trên màn hình cho tới khi xong. File cài đặt không đòi quyền quản trị.
+2. Mở file vừa tải. Nếu Windows hiện bảng «Windows đã bảo vệ PC của bạn», bấm **Thông tin thêm** (More info) rồi **Vẫn chạy** (Run anyway), giải thích ở [bên dưới](#canh-bao). Bộ cài có chữ tiếng Anh: chọn **I accept the agreement**, bấm **Next**, rồi **Install**. File cài đặt không đòi quyền quản trị.
 3. Mở **The Last Tape** từ biểu tượng trên màn hình nền hoặc từ menu Start.
 
-**Không muốn cài?** Tải `The-Last-Tape-Windows.zip` (khoảng 429 MB) cũng ở phần Assets. Bấm chuột phải vào file zip, chọn **Giải nén tất cả** (Extract All), mở thư mục `The Last Tape` rồi chạy `The Last Tape.exe`. Đừng chạy game ngay bên trong file zip.
+**Không muốn cài?** Nên dùng file cài đặt, nhưng bạn cũng có thể tải `The-Last-Tape-Windows.zip` (khoảng 429 MB) ở phần Assets. Bấm chuột phải vào file zip, chọn **Giải nén tất cả** (Extract All), mở thư mục `The Last Tape` rồi chạy `The Last Tape.exe`. Đừng chạy game ngay bên trong file zip.
 
 **Gỡ game:** Cài đặt Windows > Ứng dụng > The Last Tape > Gỡ cài đặt. Nếu dùng bản zip thì chỉ cần xoá thư mục game. Thiết lập và bộ nhớ đệm của game nằm ở `%LOCALAPPDATA%\CuonBang` (dán dòng này vào thanh địa chỉ của File Explorer). Muốn sạch hẳn thì xoá luôn thư mục đó.
 
@@ -51,8 +51,8 @@ Với bản zip, thư mục `Engine` nằm ngay trong thư mục `The Last Tape`
 |---|---|---|
 | Hệ điều hành | Windows 10 hoặc 11, 64-bit | Windows 11 |
 | Card đồ hoạ | DirectX 12, RTX 3060 / RX 6600 trở lên | RTX 3070 Ti 8 GB |
-| RAM | 16 GB | 64 GB |
-| Ổ cứng | Khoảng 1 GB trống khi cài, game chiếm khoảng 512 MB | |
+| RAM | 16 GB (game dùng khoảng 4,4 GB) | 64 GB |
+| Ổ cứng | Khoảng 1 GB trống khi cài, game chiếm hơn 500 MB | |
 
 Bản này mới được chạy thử trên đúng một máy như cột bên phải. Chưa thử trên Windows 10, các card khác và máy chưa có Visual C++. Máy yếu hơn có thể chạy giật hoặc không chạy được.
 Bản Mac: chưa có.
