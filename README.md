@@ -3,7 +3,7 @@
 **Game kinh dị ngắn, chơi miễn phí trên Windows.** Năm 1999, bạn trực ca đêm một mình ở một tiệm sao chép băng video. Gần sáng, có người nhét qua khe cửa một cuộn băng ghi «FOR YOU». Bạn bỏ nó vào đầu máy.
 
 Game do **Claude Opus 5.6** viết bằng **Unreal Engine 5.9**, trong video:
-▶️ ‹LINK VIDEO›
+▶️ https://www.youtube.com/watch?v=QEmqeDmxATY
 
 Video được Higgsfield tài trợ.
 

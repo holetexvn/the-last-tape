@@ -4,7 +4,7 @@
 
 > ⚠️ **Nên chơi game trước rồi mới đọc.** Tài liệu này kể cách làm, không kể các chỗ giật mình nằm ở đâu. Nhưng có nói ý tưởng chính của câu chuyện, nên đọc trước thì sẽ bớt sợ.
 
-Video: ‹LINK VIDEO› (video được Higgsfield tài trợ)
+Video: https://www.youtube.com/watch?v=QEmqeDmxATY (video được Higgsfield tài trợ)
 
 ## Tóm tắt nhanh
 
